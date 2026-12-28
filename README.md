@@ -69,3 +69,7 @@ By Ioannis Baltzakis. Built with [three.js](https://threejs.org) r159 (MIT licen
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)). The L-system figures are from
 Prusinkiewicz P, Lindenmayer A (1990) *The Algorithmic Beauty of Plants*, Springer, available at
 [algorithmicbotany.org](http://algorithmicbotany.org/papers/#abop). All other references are in the app.
+
+## Licence
+
+[MIT](LICENSE): free to use, adapt and share, as long as the copyright notice stays with it.
