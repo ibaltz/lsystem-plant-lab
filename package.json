@@ -1,0 +1,16 @@
+{
+  "name": "lsystem-plant-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D teaching tool for L-systems and functional-structural plant models",
+  "scripts": {
+    "build": "node build.js && node -e \"require('fs').copyFileSync('dist/lsystem-plant-lab.html','docs/index.html')\"",
+    "test": "node --test tests/*.test.js",
+    "check": "node tools/check.js",
+    "shots": "node shot.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  },
+  "homepage": "https://ibaltz.github.io/lsystem-plant-lab/"
+}
