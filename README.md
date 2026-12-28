@@ -63,6 +63,11 @@ npm run build     # assemble src/ into dist/ and docs/index.html
 | `src/ui.js`, `src/index.tpl.html` | Interface, charts, lessons and methods |
 | `tests/`, `tools/` | Tests and command-line checks |
 
+## Privacy
+
+The online page counts visits with Cloudflare Web Analytics, which uses no cookies. A downloaded
+copy contains the same snippet but does not run it, so it makes no network requests.
+
 ## Credits
 
 By Ioannis Baltzakis. Built with [three.js](https://threejs.org) r159 (MIT licence, see

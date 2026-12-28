@@ -3896,5 +3896,13 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 else boot();
 })();
 </script>
+<script>
+if (location.hostname === 'ibaltz.github.io') {
+  const s = document.createElement('script');
+  s.defer = true; s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "f9750a4a02434800b55e22513e3918eb"}');
+  document.body.appendChild(s);
+}
+</script>
 </body>
 </html>
